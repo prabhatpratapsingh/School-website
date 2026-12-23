@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title description">
+  <title id="title">Default faculty profile picture</title>
+  <desc id="description">A blue illustration of a faculty member</desc>
+  <rect width="320" height="320" fill="#e8efff"/>
+  <circle cx="160" cy="118" r="58" fill="#f4c7a1"/>
+  <path d="M98 120c0-50 25-78 63-78s61 28 61 78c-17-19-37-29-62-29-23 0-43 10-62 29Z" fill="#1e3a8a"/>
+  <path d="M46 320c10-78 54-119 114-119s104 41 114 119Z" fill="#2563eb"/>
+  <path d="m160 209 34 42-34 38-34-38Z" fill="#fff"/>
+  <path d="m160 210 16 20-16 20-16-20Z" fill="#fbbf24"/>
+</svg>
